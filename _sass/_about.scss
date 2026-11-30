@@ -692,8 +692,14 @@
   .bio-full {
     max-width: 696px;
     margin: 0 auto;
+    padding-inline: 1rem;
+    border-left: 2px solid rgba(10, 112, 101, 0.35);
     position: relative;
     background-color: var(--global-bg-color);
+
+    html[data-theme="dark"] & {
+      border-left-color: rgba(60, 191, 173, 0.4);
+    }
   }
 
   p,
