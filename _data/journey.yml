@@ -24,7 +24,6 @@ locations:
         type: visit
         year: "2024"
         photo: assets/img/about_13.jpeg
-        url: "/?photo=about_13.jpeg#gallery"
 
       - title: Huawei Tech Arena Ireland Award
         type: award
@@ -79,7 +78,6 @@ locations:
         type: visit
         year: "2024"
         photo: assets/img/about_5.jpeg
-        url: "/?photo=about_5.jpeg#gallery"
 
       - title: George Boole statue, UCC
         type: visit
@@ -143,7 +141,6 @@ locations:
         type: visit
         year: "2022"
         photo: assets/img/about_12.jpeg
-        url: "/?photo=about_12.jpeg#gallery"
         note: Field visit to Zipline's medical-delivery drone hub
 
   - name: Ibadan
