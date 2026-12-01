@@ -21,32 +21,87 @@ images:
 gsap: true
 ---
 
-<div class="bio-container">
-  <!-- ── Bio ──────────────────────────────────────────────────────────── -->
-  <div class="bio-full" id="bioFull" markdown="1">
+<section class="about-aspect about-aspect--research page-section" id="research" aria-labelledby="research-heading">
+  <div class="page-container about-aspect-layout">
+    <div class="about-aspect-label"><span>01</span> PhD research</div>
+    <div class="about-aspect-content">
+      <h2 id="research-heading">Understanding mental health through financial behaviour</h2>
+      <p>
+        I am a Ph.D. candidate in UCD's School of Computer Science, working with <a href="https://www.ml-labs.ie/">ML-Labs</a> and the
+        <a href="https://moodmoney.ucd.ie/">Mood and Money Lab</a> under the supervision of
+        <a href="https://people.ucd.ie/mark.matthews">Associate Professor Mark Matthews</a>.
+      </p>
+      <p>
+        My research focuses on assessing mental health in people with bipolar disorder through financial data, statistical analysis,
+        privacy-preserving machine learning, and participatory studies. It also spans data collection and engineering, machine learning modelling,
+        and human-computer interaction.
+      </p>
 
-Hi, welcome to my profile page! You can call me Dara.
+      <div class="about-aspect-education">
+        <h3>Education</h3>
+        <ul>
+          <li>Ph.D. in Machine Learning (2027), University College Dublin</li>
+          <li>Master of Science in Engineering Artificial Intelligence (2023), Carnegie Mellon University</li>
+          <li>Bachelor of Science in Electrical &amp; Electronic Engineering (2019), University of Ibadan, Nigeria</li>
+        </ul>
+      </div>
 
-I am a fourth-year Ph.D. Candidate at the University College Dublin, in the School of Computer Science under the [ML-Labs](https://www.ml-labs.ie/) and the [Mood and Money Lab](https://moodmoney.ucd.ie/). I am being supervised by [Associate Professor Mark Matthews](https://people.ucd.ie/mark.matthews).
+      {% if page.selected_papers %}
+        <div class="about-aspect-publications">
+          <h3>Selected publications</h3>
+          {% include selected_papers.liquid %}
+          <a class="about-aspect-link" href="{{ '/publications/' | relative_url }}">Browse all publications &rarr;</a>
+        </div>
+      {% endif %}
+    </div>
 
-My research focuses on assessing the mental health of individuals with bipolar disorder using objective financial data, statistical analysis, privacy-preserving machine learning and public engaging participatory studies. My work spans data collection and engineering to support efficient machine learning modelling, as well as human-computer interaction.
+  </div>
+</section>
 
-I am an AWS- and Azure-certified data science and machine learning professional with 5+ years of experience across data analytics, data science, and machine learning in healthcare (mental health research), AI and software engineering education, security, telecommunications, power and supply chain industries.
+<section class="about-aspect about-aspect--community page-section" id="community" aria-labelledby="community-heading">
+  <div class="page-container about-aspect-layout">
+    <div class="about-aspect-label"><span>02</span> Community</div>
+    <div class="about-aspect-content">
+      <h2 id="community-heading">Purpose can be a form of care</h2>
+      <p>
+        I co-founded RISE Initiative in my hometown of Oyo to help young people find purpose through leadership, career guidance, and the SDGs.
+        That commitment has taken me into community spaces in Nigeria, where I supported STEM education and opened conversations about mental and
+        sexual health. While studying at CMU-Africa in Kigali, Rwanda, I led an online Python programme for African university students and a
+        mindfulness session for secondary school students.
+      </p>
+      <p>
+        With the Mentally Aware Nigeria Initiative, I led conversation cafés and mental health walks. With Aware Ireland, I now facilitate peer
+        support for people living with depression, bipolar disorder, and related conditions. Across these paths, I want people to feel heard,
+        supported, and able to shape their own wellbeing and futures.
+      </p>
+      <a class="about-aspect-link" href="{{ '/outreaches/' | relative_url }}">Explore my community work &rarr;</a>
+    </div>
+  </div>
+</section>
 
-#### Education
-
-- Ph.D. in Machine Learning (2027), University College Dublin
-- Master of Science in Engineering Artificial Intelligence (2023), Carnegie Mellon University
-- Bachelor of Science in Electrical &amp; Electronic Engineering (2019), University of Ibadan, Nigeria
-
-</div>
-</div>
+<section class="about-aspect about-aspect--engineering page-section" id="engineering" aria-labelledby="engineering-heading">
+  <div class="page-container about-aspect-layout">
+    <div class="about-aspect-label"><span>03</span> Engineer</div>
+    <div class="about-aspect-content">
+      <h2 id="engineering-heading">Building ML systems from data to deployment</h2>
+      <p>
+        I am an AWS- and Azure-certified data science and machine learning professional with more than five years of experience. My work spans
+        analytics, AI, and software engineering across mental health research, education, security, telecommunications, power, and supply chains.
+      </p>
+      <div class="about-aspect-actions">
+        <a class="about-aspect-link" href="{{ '/projects/' | relative_url }}">See my projects &rarr;</a>
+        <a class="about-aspect-link" href="{{ '/cv/' | relative_url }}">View my CV &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 {% assign carousel_images = "about_x1.jpeg,expert-generalist-institute-dinner.jpeg,dara5.jpeg,about_9.jpeg,aware_volunteering.JPG,about_105.jpeg,miua_volunteer.jpeg,about_7.jpeg,about_8.jpeg,about_1.jpeg,about_14.jpeg,about_4.jpeg,about_10.jpeg,about_2.jpeg,about_6.jpeg,about_11.jpeg,about_104.jpg,about_103.jpg,about_102.jpg,about_101.jpg" | split: "," %}
 
 {% assign carousel_captions = "Computational Methods for Mental Health and Wellbeing Workshop Presentation at CIBB, Rome, Italy (2026)|At the Expert Generalist Institute's inaugural dinner at Dogpatch Labs, Dublin (2026)|Participating in the Tech Ireland Hackathon (2026)|ML-Labs Summer School (2026)|Aware Ireland Volunteer Training Weekend (2026)|At the Colosseum, Rome, Italy (2026)|Volunteering at the Conference on Medical Image Understanding and Analysis (2026)|Huawei Tech Arena Ireland 1st Place Award Presentation (2025)|Huawei Tech Arena Ireland 1st Place Award Plaque (2025)|My First PhD Poster at the UCD PhD/MSc by Research Poster Presentation (2024)|UCC AI Quest Award Presentation (2024)|Dublin Tech Summit (2024)|George Boole Statue, University College Cork (2024)|MSc Graduation, Carnegie Mellon University (2023)|CMU Social Feature for the Highest-Ranked Rwandan Team at Umoja Hack (2022)|CMU-Africa Social Event (2022)|RISE Initiative Leadership Bootcamp (2019)|Winner, Etisalat Innovation Moment for Etisalat Merit Awardees (2016)|Etisalat Merit Award Presentation (2016)|Etisalat Merit Award Presentation (2015)" | split: "|" %}
 
 <div class="gallery-section" id="gallery">
+  <h2 class="gallery-heading">Moments along the way</h2>
   <p class="gallery-nudge">👉 Walk with me — swipe, drag, or nudge through my journey.</p>
   <swiper-container
     class="photo-swiper"

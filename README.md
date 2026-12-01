@@ -9,11 +9,10 @@ Oluwadara Adedeji's personal academic website — live at [darasi.me](https://da
 Custom work layered on top of the base al-folio theme:
 
 - **Hero** — Oversized name + portrait, a live-status strip, and a logo wall of institutions, over a backdrop of grid lines and soft green radial glows (desktop) that redistribute into vertical bands on mobile.
-- **Interactive terminal bio** — A typed-out zsh session animates through a brief introduction, then reveals the full bio below. Zero-space collapse until it's ready so the carousel below doesn't float on empty whitespace.
+- **Three-part About page** — Research, community work, and engineering each have their own section, with publications and education alongside the research.
 - **Photo coverflow** — A Swiper-powered 3D cover-flow carousel of personal and professional moments, with click-and-drag on desktop and touch swipe on mobile.
-- **Pinboard** — Three sticky-note identity cards (Researcher · Engineer · Community) pinned over a backdrop that mixes grid lines, soft green glows, and hand-shaped green ink splatters.
 - **Achievement strip** — Animated counters for publications, modules taught, cloud certifications, and youth impacted.
-- **Section-aware backgrounds** — Each major section has its own treatment: grid + glow in the hero and pinboard, warm cream paper tone in Selected Publications, hairline divider between News and Publications.
+- **Section-aware backgrounds** — The hero uses grid lines and soft green glows, while the research section has a warm paper tone and the other sections use subtle dividers.
 - **Footer signature** — Hand-signed "Darasimi" wordmark credit, with a hand-drawn heart standing in for the dot on the final "i".
 - **Dark + light themes** everywhere — every custom treatment themes correctly.
 

@@ -103,7 +103,7 @@ SDGs training in Bayero University Kano (BUK) Secondary School, Kano, Nigeria --
 
 ### [Mastercard Foundation Scholarship](https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html) · 2021 — 2023
 
-- Organised and led an online community development project to teach ~40 African university students the Python programming language.
+- While studying at CMU-Africa in Kigali, Rwanda, organised and led an online community development project to teach ~40 African university students Python.
 
 <span id="stemi-makers"></span>
 

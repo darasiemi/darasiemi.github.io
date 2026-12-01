@@ -5,7 +5,13 @@ layout: home
 <section class="hero-section">
   <div class="hero-inner">
     <div class="hero-text-col">
-      <span class="hero-eyebrow">PhD Researcher &nbsp;·&nbsp; AI Engineer &nbsp;·&nbsp; Community Builder</span>
+      <nav class="hero-eyebrow" aria-label="About page sections">
+        <a href="#research"><span class="hero-eyebrow-number">01</span> PhD Researcher</a>
+        <span class="hero-eyebrow-separator" aria-hidden="true">·</span>
+        <a href="#community"><span class="hero-eyebrow-number">02</span> Community Builder</a>
+        <span class="hero-eyebrow-separator" aria-hidden="true">·</span>
+        <a href="#engineering"><span class="hero-eyebrow-number">03</span> AI Engineer</a>
+      </nav>
       <h1 class="hero-name">
         <span class="hero-first">{{ site.first_name }}</span>
         <span class="hero-last">{{ site.last_name }}</span>
@@ -88,45 +94,8 @@ layout: home
   </div>
 </section>
 
-<!-- ── Bio + Gallery (from page content) ─────────────────────────────────── -->
+<!-- ── About sections and gallery (from page content) ────────────────────── -->
 <div class="about-content-wrap">{{ content }}</div>
-
-<!-- ── Pinboard — the three identities as pinned sticky notes ────────────── -->
-<div class="page-section page-section--pinboard">
-  <div class="page-container">
-    <div class="pinboard">
-      <article class="sticky-note sticky-note--teal">
-        <span class="sticky-note-pin" aria-hidden="true"></span>
-        <div class="sticky-note-content">
-          <span class="sticky-note-icon"><i class="ti ti-brain"></i></span>
-          <h3 class="sticky-note-title">Researcher</h3>
-          <p class="sticky-note-desc">Mental health &amp; financial data ML at UCD</p>
-          <a href="{{ '/publications/' | relative_url }}" class="sticky-note-link">Publications &rarr;</a>
-        </div>
-      </article>
-
-      <article class="sticky-note sticky-note--cream">
-        <span class="sticky-note-pin" aria-hidden="true"></span>
-        <div class="sticky-note-content">
-          <span class="sticky-note-icon"><i class="ti ti-code"></i></span>
-          <h3 class="sticky-note-title">Engineer</h3>
-          <p class="sticky-note-desc">Builds ML/AI systems end-to-end — from research to deployment. AWS &amp; Azure certified.</p>
-          <a href="{{ '/cv/' | relative_url }}" class="sticky-note-link">CV &rarr;</a>
-        </div>
-      </article>
-
-      <article class="sticky-note sticky-note--rose">
-        <span class="sticky-note-pin" aria-hidden="true"></span>
-        <div class="sticky-note-content">
-          <span class="sticky-note-icon"><i class="ti ti-users"></i></span>
-          <h3 class="sticky-note-title">Community</h3>
-          <p class="sticky-note-desc">Mental health volunteer &amp; youth mentor across 3 countries</p>
-          <a href="{{ '/outreaches/' | relative_url }}" class="sticky-note-link">Impact &rarr;</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</div>
 
 <!-- ── Achievement Strip ─────────────────────────────────────────────────── -->
 <div class="achievement-strip">
@@ -164,22 +133,9 @@ layout: home
   <div class="page-section page-section--news">
     <div class="page-container">
       <div class="about-section">
-        <h2 class="about-section-heading"><a href="{{ '/news/' | relative_url }}">news</a></h2>
+        <h2 class="about-section-heading">news</h2>
         {% include news.liquid limit=true %}
         <p class="news-see-all">Want more? <a href="{{ '/news/' | relative_url }}">Read every news update →</a></p>
-      </div>
-    </div>
-  </div>
-{% endif %}
-
-<!-- ── Selected Publications ─────────────────────────────────────────────── -->
-{% if page.selected_papers %}
-  <div class="page-section page-section--divided page-section--publications">
-    <div class="page-container">
-      <div class="about-section">
-        <h2 class="about-section-heading"><a href="{{ '/publications/' | relative_url }}">selected publications</a></h2>
-        {% include selected_papers.liquid %}
-        <p class="news-see-all">Want more? <a href="{{ '/publications/' | relative_url }}">Browse the complete list of publications &rarr;</a></p>
       </div>
     </div>
   </div>
@@ -193,7 +149,7 @@ layout: home
     <div class="page-section page-section--divided page-section--writing" id="selected-writing">
       <div class="page-container">
         <div class="about-section">
-          <h2 class="about-section-heading"><a href="{{ '/blog/' | relative_url }}">selected blog posts</a></h2>
+          <h2 class="about-section-heading">selected blog posts</h2>
           <div class="selected-writing">
             {% for post in selected_posts %}
               <article class="selected-writing-item">
