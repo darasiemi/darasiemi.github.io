@@ -415,7 +415,9 @@ function afterPreloader(eventName, callback) {
     });
   });
 
-  var sections = document.querySelectorAll(".gallery-section, .pinboard, .achievement-strip, .photo-divider, .about-section, .social-section");
+  var sections = document.querySelectorAll(
+    ".about-aspect-label, .about-aspect-content > *, .gallery-section, .pinboard, .achievement-strip, .photo-divider, .about-section, .social-section"
+  );
   if (!("IntersectionObserver" in window)) return;
 
   function countAchievements(strip) {
