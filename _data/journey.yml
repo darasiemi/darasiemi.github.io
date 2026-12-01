@@ -20,11 +20,6 @@ locations:
         url: /cv/
         note: Mental health & financial data ML research with ML-Labs
 
-      - title: IBM Research AI Workshop
-        type: visit
-        year: "2024"
-        photo: assets/img/about_13.jpeg
-
       - title: Huawei Tech Arena Ireland Award
         type: award
         year: "2025"
@@ -73,11 +68,6 @@ locations:
         year: "2024"
         photo: assets/img/about_14.jpeg
         url: "/?photo=about_14.jpeg#gallery"
-
-      - title: President's Office, University College Cork
-        type: visit
-        year: "2024"
-        photo: assets/img/about_5.jpeg
 
       - title: George Boole statue, UCC
         type: visit
@@ -132,16 +122,6 @@ locations:
         photo: assets/img/mindfulness_studentgroup.jpg
         url: /outreaches/#mindfulness-training
         note: Mental-health workshop for ~120 secondary-school students
-
-  - name: Muhanga
-    country: Rwanda
-    coords: [-2.0847, 29.7558]
-    events:
-      - title: Visit to Zipline Rwanda
-        type: visit
-        year: "2022"
-        photo: assets/img/about_12.jpeg
-        note: Field visit to Zipline's medical-delivery drone hub
 
   - name: Ibadan
     country: Nigeria
