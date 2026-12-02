@@ -85,8 +85,13 @@ gsap: true
     <div class="about-aspect-content">
       <h2 id="engineering-heading">Building ML systems from data to deployment</h2>
       <p>
-        I am an AWS- and Azure-certified data science and machine learning professional with more than five years of experience. My work spans
-        analytics, AI, and software engineering across mental health research, education, security, telecommunications, power, and supply chains.
+        I am always working on something, following my curiosity and interests wherever they lead. I love learning, both for the joy of it and because it expands my capacity to solve more problems. I move with the confidence that comes from what I have learned and the humility to know there is always more to discover. Andrew Carnegie's words, <a href="https://www.cmu.edu/news/stories/archives/2021/august/orientation-convocation.html">“My heart is in the work”</a>, capture that spirit.
+      </p>
+      <p>
+        My portfolio spans professional work, hobby projects, and hackathons. A few examples: <a href="{{ '/projects/4_project/' | relative_url }}">Financial Analysis AI</a> brings together LLMs, retrieval-augmented generation, and an AI agent to make Nigerian companies' annual reports easier to explore. My <a href="{{ '/projects/1_project/' | relative_url }}">mental health MLOps project</a> takes multimodal stress prediction through the full ML lifecycle, from infrastructure and experimentation to deployment and monitoring. A <a href="{{ '/projects/2_project/' | relative_url }}">financial fraud data engineering project</a> builds an end-to-end pipeline for synthetic transactions, from ingestion and orchestration to warehousing and analysis.
+      </p>
+      <p>
+        Across these and other projects, I draw on more than five years of data science and machine learning experience, alongside AWS and Azure certifications.
       </p>
       <div class="about-aspect-actions">
         <a class="about-aspect-link" href="{{ '/projects/' | relative_url }}">See my projects &rarr;</a>
