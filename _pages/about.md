@@ -58,30 +58,9 @@ gsap: true
   </div>
 </section>
 
-<section class="about-aspect about-aspect--community page-section" id="community" aria-labelledby="community-heading">
-  <div class="page-container about-aspect-layout">
-    <div class="about-aspect-label"><span>02</span> Community</div>
-    <div class="about-aspect-content">
-      <h2 id="community-heading">Purpose can be a form of care</h2>
-      <p>
-        I co-founded RISE Initiative in my hometown of Oyo to help young people find purpose through leadership, career guidance, and the SDGs.
-        That commitment has taken me into community spaces in Nigeria, where I supported STEM education and opened conversations about mental and
-        sexual health. While studying at CMU-Africa in Kigali, Rwanda, I led an online Python programme for African university students and a
-        mindfulness session for secondary school students.
-      </p>
-      <p>
-        With the Mentally Aware Nigeria Initiative, I led conversation cafés and mental health walks. With Aware Ireland, I now facilitate peer
-        support for people living with depression, bipolar disorder, and related conditions. Across these paths, I want people to feel heard,
-        supported, and able to shape their own wellbeing and futures.
-      </p>
-      <a class="about-aspect-link" href="{{ '/outreaches/' | relative_url }}">Explore my community work &rarr;</a>
-    </div>
-  </div>
-</section>
-
 <section class="about-aspect about-aspect--engineering page-section" id="engineering" aria-labelledby="engineering-heading">
   <div class="page-container about-aspect-layout">
-    <div class="about-aspect-label"><span>03</span> Engineer</div>
+    <div class="about-aspect-label"><span>02</span> Engineer</div>
     <div class="about-aspect-content">
       <h2 id="engineering-heading">Building ML systems from data to deployment</h2>
       <p>
@@ -97,6 +76,27 @@ gsap: true
         <a class="about-aspect-link" href="{{ '/projects/' | relative_url }}">See my projects &rarr;</a>
         <a class="about-aspect-link" href="{{ '/cv/' | relative_url }}">View my CV &rarr;</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-aspect about-aspect--community page-section" id="community" aria-labelledby="community-heading">
+  <div class="page-container about-aspect-layout">
+    <div class="about-aspect-label"><span>03</span> Community</div>
+    <div class="about-aspect-content">
+      <h2 id="community-heading">Purpose can be a form of care</h2>
+      <p>
+        I co-founded RISE Initiative in my hometown of Oyo to help young people find purpose through leadership, career guidance, and the Sustainable Development Goals (SDGs).
+        That commitment has taken me into community spaces in Nigeria, where I supported STEM education and opened conversations about mental and
+        sexual health. While studying at CMU-Africa in Kigali, Rwanda, I led an online Python programme for African university students and a
+        mindfulness session for secondary school students.
+      </p>
+      <p>
+        With the Mentally Aware Nigeria Initiative (MANI), I led conversation cafés and mental health walks. With Aware Ireland, I now facilitate peer
+        support for people living with depression, bipolar disorder, and related conditions. Across these paths, I want people to feel heard,
+        supported, and able to shape their own wellbeing and futures.
+      </p>
+      <a class="about-aspect-link" href="{{ '/outreaches/' | relative_url }}">Explore my community work &rarr;</a>
     </div>
   </div>
 </section>
