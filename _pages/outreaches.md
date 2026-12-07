@@ -12,7 +12,7 @@ nav_order: 5
 
 I am committed to translating research into real-world impact, particularly in mental health and youth development. I am passionate about volunteering and have contributed to initiatives in mental health, community development, and STEM education, impacting over 1,500 young people. My goal is to impact 10,000 young people in the next 10 years.
 
-I want to see others win. When the people I support grow and succeed, I win too, and that is where I find my deepest fulfillment.
+I want to see others thrive and win. When the people I support grow and succeed, I win too, and that is where I find my deepest fulfillment.
 
 ## Mental Health and Mindfulness Volunteering
 
