@@ -3,6 +3,8 @@ layout: post
 title: Genius Plays, AI Displays, and Stallion Parades - My Summer School Experience at ML Labs
 date: 2024-09-06 00:00:00-0400
 description: ML Labs Summer school
+feature_label: Published by
+feature_publisher: Centre for Research Training in Machine Learning (ML-Labs)
 tags:
   - summer schools
 categories:

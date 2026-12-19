@@ -3,6 +3,8 @@ layout: post
 title: SEEES UI organizes Automation and Control Training
 date: 2016-09-15 00:00:00-0400
 description: Automatoion training
+feature_label: Published on
+feature_publisher: SEEES UI blog (Society of Electrical and Electronic Engineering Students, University of Ibadan)
 categories: commentary
 ---
 

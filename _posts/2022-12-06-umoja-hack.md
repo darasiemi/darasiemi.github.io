@@ -3,6 +3,8 @@ layout: post
 title: Data Science Club Competes in Hack-a-Thon
 date: 2022-12-06 00:00:00-0400
 description: Umoja Hack
+feature_label: Featured by
+feature_publisher: Carnegie Mellon University
 tags:
   - hackathon
 categories:

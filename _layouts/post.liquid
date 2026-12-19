@@ -65,6 +65,18 @@ layout: default
       <hr>
     {% endif %}
     <div id="markdown-content">
+      {% if page.feature_publisher %}
+        <aside class="post-feature-note" aria-label="Publication feature">
+          <span class="post-feature-note__label">{{ page.feature_label }}</span>
+          {% if page.feature_url %}
+            <p>
+              <a href="{{ page.feature_url }}">{{ page.feature_publisher }}</a>, {{ page.feature_context }}.
+            </p>
+          {% else %}
+            <p>{{ page.feature_publisher }}.</p>
+          {% endif %}
+        </aside>
+      {% endif %}
       {{ content }}
     </div>
   </article>

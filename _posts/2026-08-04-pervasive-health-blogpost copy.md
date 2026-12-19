@@ -2,7 +2,11 @@
 layout: post
 title: What does your spending say about your mental health?
 date: 2026-08-04 00:00:00-0400
-description: EAI PervasiveHealth 2026 blog post
+description: Featured by Aware Ireland, a mental health non-profit and collaborator on the research.
+feature_label: Featured by
+feature_publisher: Aware Ireland
+feature_url: https://www.aware.ie/guest-blog-ucd-mood-and-money-lab/
+feature_context: a mental health non-profit in Ireland and a collaborator on the project
 tags:
   - mental health
 categories:

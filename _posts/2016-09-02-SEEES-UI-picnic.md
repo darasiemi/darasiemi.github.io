@@ -3,6 +3,8 @@ layout: post
 title: SEEES Picnic 2016 - Eating, Games and More Fun.
 date: 2016-09-02 00:00:00-0400
 description: SEEES UI Picnic 2016
+feature_label: Published on
+feature_publisher: SEEES UI blog (Society of Electrical and Electronic Engineering Students, University of Ibadan)
 categories: lifestyle
 ---
 

@@ -3,6 +3,8 @@ layout: post
 title: Banking apps could help manage mental health, UCD study finds
 date: 2026-08-10 00:00:00-0400
 description: Scoping Review in Frontiers in Public Health
+feature_label: Featured by
+feature_publisher: UCD Research
 tags:
   - mental health
 categories:

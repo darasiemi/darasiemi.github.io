@@ -3,6 +3,8 @@ layout: post
 title: Ideate to Innovate
 date: 2017-03-31 00:00:00-0400
 description: Innovation blogpost
+feature_label: Published on
+feature_publisher: SEEES UI blog (Society of Electrical and Electronic Engineering Students, University of Ibadan)
 categories: commentary
 ---
 
