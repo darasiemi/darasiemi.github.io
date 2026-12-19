@@ -5,6 +5,9 @@ date: 2025-11-23 00:00:00-0400
 description: Huawei Tech Arena Ireland
 feature_label: Featured by
 feature_publisher: UCD School of Computer Science
+additional_feature:
+  publication: UCD CS News 2026, page 10
+  url: https://www.ucd.ie/cs/t4media/UCD_CSNews_2026_Web.pdf#page=10
 featured_on_about: true
 about_excerpt: How our team won first place in a challenge to optimize LLM inference.
 tags:

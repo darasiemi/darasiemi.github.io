@@ -5,6 +5,9 @@ date: 2026-08-31 00:00:00-0400
 description: UCD CS PhD Research Spotlight
 feature_label: Featured by
 feature_publisher: UCD School of Computer Science
+additional_feature:
+  publication: UCD CS News 2026, page 6
+  url: https://www.ucd.ie/cs/t4media/UCD_CSNews_2026_Web.pdf?#page=6
 featured_on_about: true
 about_excerpt: A look at the connections between money, mental health, and my PhD research.
 tags:

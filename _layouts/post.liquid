@@ -75,6 +75,11 @@ layout: default
           {% else %}
             <p>{{ page.feature_publisher }}.</p>
           {% endif %}
+          {% if page.additional_feature %}
+            <p class="post-feature-note__secondary">
+              Also featured in <a href="{{ page.additional_feature.url }}">{{ page.additional_feature.publication }}</a>.
+            </p>
+          {% endif %}
         </aside>
       {% endif %}
       {{ content }}
